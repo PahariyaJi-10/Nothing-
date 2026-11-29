@@ -6,23 +6,6 @@
 - 📫 Reach me at: [divyanshpahariya@gmail.com]
 
 
-### Languages
-- JavaScript / TypeScript
-- Python
-- [Rust / Go / Java / C# / PHP / Ruby / etc.]
-
-### Frontend
-- React
-- Next.js
-- Tailwind CSS
-- HTML / CSS
-
-### Backend
-- Node.js
-- Express
-- FastAPI
-- PostgreSQL
-- MongoDB
 
 
 
